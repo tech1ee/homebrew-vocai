@@ -1,6 +1,6 @@
 cask "vocai" do
-  version "1.0.32"
-  sha256 "e9360ffa1cd1c60c9fce7da7f8963dddee9b39e4ec4f62025fd5ad5c66f59f0e"
+  version "1.0.33"
+  sha256 "daa563751ed43333691f7b80eb3a7c9b960c4e0c1f9bcc3c76974e51eb36edb1"
 
   url "https://vocai.net/updates/VocAI-#{version}.dmg"
   name "VocAI"
